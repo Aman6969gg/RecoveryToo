@@ -7,6 +7,7 @@
 // #include <iomanip>
 
 void Memory_Scan(QTextStream &out, QTextStream &input);
+int File_manage(QString &name_of_file,QTextStream &out, QTextStream &input);
 QString Get_Raw_Disk(QString partition);
 int main(int argc, char *argv[])
 {
@@ -15,9 +16,10 @@ int main(int argc, char *argv[])
 
     QTextStream input(stdin);
     QTextStream out(stdout);
-
+    QString name_of_file;
 
     Memory_Scan(out,input);
+    // File_manage(name_of_file);
 
     return 0;
 
@@ -26,7 +28,7 @@ int main(int argc, char *argv[])
 
 void Memory_Scan(QTextStream &out,QTextStream &input){
     QList<QStorageInfo> Partitions = QStorageInfo::mountedVolumes();
-    out<<"number of partition that are present are "<<Partitions.size();
+    out<<" this is a branch main2 number of partition that are present are "<<Partitions.size();
     out.flush();
     for(int i = 0;i<Partitions.size();i++)
     {
@@ -86,22 +88,40 @@ void Memory_Scan(QTextStream &out,QTextStream &input){
                 (unsigned char)chunk[i+2]== 0xFF){
                 out<<"jpeg found at byte : "<< position+i;
                 out.flush();
-                disk.seek(position);
+                // disk.seek(position+1);
+                // QString name_of_file = QString::number(position+1);
+                // File_manage(name_of_file,out,input);SR
+                while(true){
+                    int j = i;
+
+                    if((unsigned char)chunk[j]==0xFF &&
+                        (unsigned char )chunk[j+1]==0xD9){
+                        out<<"found FF and D9 at this position "<<position+1;
+                        break;
+
+
+                    }
+                      j++;
+                }
 
 
             }
-        }
 
+
+
+
+        }
         position +=chunk.size();
     }
 
 }
 
-void File_manage(QTextStream &out, QTextStream &input ){
-    out<<"enter the file name \n";
+int File_manage(QString &name_of_file, QTextStream &out, QTextStream &input ){
+    out<<"enter the file name is \n"<<&name_of_file;
     out.flush();
+    QString jpeg =".jpeg";
 
-    QString filename = input.readLine();
+    QString filename = name_of_file+jpeg;
     QFile file(filename);
     out<<"["<<filename<<"]";
     out.flush();
@@ -132,4 +152,5 @@ void File_manage(QTextStream &out, QTextStream &input ){
             out.flush();
         }
     }
+    return 0;
 }
