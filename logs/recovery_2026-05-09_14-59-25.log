@@ -1,0 +1,9 @@
+=== RecoveryToo Log Started: 2026-05-09_14-59-25 ===
+=== RecoveryToo Log Started: 2026-05-09_14-59-25 ===
+[2026-05-09 14:59:25.639] [INFO    ] [CORE      ] [0x564da48a7500] RecoveryToo v1.0.0 starting
+[2026-05-09 14:59:25.639] [INFO    ] [SYSTEM    ] [0x564da48a7500] Qt version: 6.8.2
+[2026-05-09 14:59:25.639] [INFO    ] [SYSTEM    ] [0x564da48a7500] CPU cores: 4
+[2026-05-09 14:59:25.794] [INFO    ] [ENUM      ] [0x564da4cabee0] Found device: /dev/sda (SSD, 238 GB)
+[2026-05-09 14:59:27.115] [INFO    ] [CORE      ] [0x564da48a7500] MainWindow initialized
+[2026-05-09 14:59:28.112] [INFO    ] [CORE      ] [0x564da48a7500] Main window shown
+[2026-05-09 14:59:28.116] [INFO    ] [UI        ] [0x564da48a7500] Device list refreshed: 1 drives

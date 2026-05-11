@@ -1,0 +1,69 @@
+=== RecoveryToo Log Started: 2026-05-09_15-00-18 ===
+=== RecoveryToo Log Started: 2026-05-09_15-00-18 ===
+[2026-05-09 15:00:18.533] [INFO    ] [CORE      ] [0x55c5569df500] RecoveryToo v1.0.0 starting
+[2026-05-09 15:00:18.533] [INFO    ] [SYSTEM    ] [0x55c5569df500] Qt version: 6.8.2
+[2026-05-09 15:00:18.533] [INFO    ] [SYSTEM    ] [0x55c5569df500] CPU cores: 4
+[2026-05-09 15:00:18.706] [INFO    ] [ENUM      ] [0x55c556dcb320] Found device: /dev/sda (SSD, 238 GB)
+[2026-05-09 15:00:18.708] [INFO    ] [ENUM      ] [0x55c556dcb320] Found device: /dev/sdb (HDD, 57 GB)
+[2026-05-09 15:00:20.064] [INFO    ] [CORE      ] [0x55c5569df500] MainWindow initialized
+[2026-05-09 15:00:21.106] [INFO    ] [CORE      ] [0x55c5569df500] Main window shown
+[2026-05-09 15:00:21.110] [INFO    ] [UI        ] [0x55c5569df500] Device list refreshed: 2 drives
+[2026-05-09 15:00:40.646] [INFO    ] [DISK      ] [0x55c5569df500] Opened /dev/sdb1 — size=7726569472 bytes, sector=512 B, sectors=15090956
+[2026-05-09 15:00:40.646] [INFO    ] [UI        ] [0x55c5569df500] Device selected: /dev/sdb1
+[2026-05-09 15:00:45.788] [INFO    ] [DISK      ] [0x55c5569df500] Closed /dev/sdb1
+[2026-05-09 15:00:45.789] [INFO    ] [DISK      ] [0x55c5569df500] Opened /dev/sdb1 — size=7726569472 bytes, sector=512 B, sectors=15090956
+[2026-05-09 15:00:45.791] [INFO    ] [UI        ] [0x55c5569df500] Device selected: /dev/sdb1
+[2026-05-09 15:01:02.510] [INFO    ] [WORKER    ] [0x55c556dcb320] Scan started on /dev/sdb1
+[2026-05-09 15:01:02.510] [INFO    ] [WORKER    ] [0x55c556dcb320] Starting EXT4 inode recovery
+[2026-05-09 15:01:02.518] [WARN    ] [EXT4      ] [0x55c556dcb320] Invalid EXT4 magic: 0x2020
+[2026-05-09 15:01:02.519] [WARN    ] [EXT4      ] [0x55c556dcb320] Primary superblock invalid, trying backup...
+[2026-05-09 15:01:02.519] [WARN    ] [EXT4      ] [0x55c556dcb320] Invalid EXT4 magic: 0x6500
+[2026-05-09 15:01:02.521] [WARN    ] [EXT4      ] [0x55c556dcb320] Invalid EXT4 magic: 0x0010
+[2026-05-09 15:01:02.521] [WARN    ] [EXT4      ] [0x55c556dcb320] Invalid EXT4 magic: 0x0808
+[2026-05-09 15:01:02.521] [ERROR   ] [EXT4      ] [0x55c556dcb320] No valid superblock found
+[2026-05-09 15:01:02.522] [WARN    ] [WORKER    ] [0x55c556dcb320] EXT4 parser init failed
+[2026-05-09 15:01:02.522] [INFO    ] [WORKER    ] [0x55c556dcb320] Starting deep carving
+[2026-05-09 15:01:02.522] [INFO    ] [CARVE     ] [0x55c556dcb320] Starting carving: 7368 MB, single sequential thread
+[2026-05-09 15:01:02.799] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_19798736.jpg | SHA256: 18350abfb1f18885cd1216f257a1f1346467a6a927053d3e13e9ec33ac0b54b2 | Size: 177558
+[2026-05-09 15:01:03.115] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_49801964.jpg | SHA256: 0e86fdc785f3ee1dd35a5ef32dacd1bef239ab6cac40acf650166578558b8b67 | Size: 76865
+[2026-05-09 15:01:03.192] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_55781669.jpg | SHA256: d27c321226ef598e174a9871ad658b2ff5f3c0d5072506516b80eab4eb99bceb | Size: 99342
+[2026-05-09 15:01:03.203] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_58043927.jpg | SHA256: 1df34bee8caa8bf2b1cb0a69cfd1cc82a8a3d53532e790894bc1d8dceb26ea8d | Size: 40507
+[2026-05-09 15:01:03.380] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_72657747.jpg | SHA256: ec4bcbf6c84d9a15ccd2871e4690e77c0efc8801d0cdf7834457ae036cb17350 | Size: 232237
+[2026-05-09 15:01:03.387] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_74170571.jpg | SHA256: 81a468abd096025e2e7a66470fd6363bad7e411436fd5c4fff8dbd903a5fb28e | Size: 680
+[2026-05-09 15:01:03.449] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_76793834.jpg | SHA256: d293775a2ffd8515800b8e96cf7ad62fa5e32b89b638d5695d56c908a90caba6 | Size: 184178
+[2026-05-09 15:01:03.768] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_109937511.jpg | SHA256: 9a302dc3dfb80eb3e705b7b13eda836539ebbccacceb494b2b5ef3d0b569883c | Size: 25481
+[2026-05-09 15:01:03.793] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_115709390.jpg | SHA256: df525072cdbfdba4e61bfbf958113c92b069af8e67cd0fffdbd1fd6131b70b71 | Size: 92789
+[2026-05-09 15:01:03.849] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_117551465.jpg | SHA256: 4d889b19eb2e36ebb6e0160b6674e721f59aa75bd963eebbe2cefb9bb9a55300 | Size: 955
+[2026-05-09 15:01:03.904] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_121895245.jpg | SHA256: 6f61b473a6e2c6d7650fac8da9f538fa85a78eed25463f1d31301332f78afcff | Size: 55209
+[2026-05-09 15:01:03.997] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_129604505.jpg | SHA256: 671b7c85bbd01c963bc101683562e588cd96bab14d6e9677d0d13b124730fec3 | Size: 41518
+[2026-05-09 15:01:04.272] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_153723136.jpg | SHA256: 74d154365a19859ec77fcc618b19c0d89ff54186c675e41ba05b1f926ca03471 | Size: 148537
+[2026-05-09 15:01:04.288] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_155465803.jpg | SHA256: c1d624232056f6c89c74fea699aa6ac114b9671150e75b3029d550cd70750741 | Size: 62084
+[2026-05-09 15:01:04.533] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_181243175.jpg | SHA256: 83300442da52728519e6fa3248509b3f937385e2d29578ea851faef92c641b0f | Size: 14196
+[2026-05-09 15:01:04.873] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_203969554.jpg | SHA256: 9a521ad382fcbce64ba1196fe048fef16b18a34cfed381c198775b93cd703435 | Size: 8031
+[2026-05-09 15:01:05.154] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_240432880.jpg | SHA256: d2b0d2f9e5f40d725815006c9f2251eaa816c29331cfa2c223ec7d9efa8d95ea | Size: 29007
+[2026-05-09 15:01:05.302] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_251680314.jpg | SHA256: ac6467c38210bb47e05b91720635203a927664b6c9eb642f7ceb8e16c9cb4e96 | Size: 82530
+[2026-05-09 15:01:05.521] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_273637585.jpg | SHA256: 6cddc3428cd246b6f201e00ea53b17e05aff97a621bfb4d9ced442cfcaab145c | Size: 10872
+[2026-05-09 15:01:05.906] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_315452110.jpg | SHA256: 2db41d8c4add3c998ac06b4542fdecdd045281381835e7d052df6e6e3d6ffdf5 | Size: 70243
+[2026-05-09 15:01:05.914] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_316736819.jpg | SHA256: 3af4b30608fb0b7c749636e692258621160b958dcb6c5afe255b32ac43100ed0 | Size: 164595
+[2026-05-09 15:01:06.091] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_334316526.jpg | SHA256: 7bd0a8ea19d8b7b18d7a8fce0dfe8b6a2f2e15d0ddd5baca9ada066e89f1b460 | Size: 23191
+[2026-05-09 15:01:06.158] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_337812840.jpg | SHA256: 06c5e84b125c12172b49ec92ac908f196e58edfe464788b576c5f8306cf9c7cd | Size: 46125
+[2026-05-09 15:01:06.173] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_340990164.jpg | SHA256: 2e97e04ac42ad32efca76ad3948156f2a3a65dd808988c8aa8170688b5c1270b | Size: 10964
+[2026-05-09 15:01:06.975] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_420631569.jpg | SHA256: e8ffd285cde4461dfd585c92c9431b9a7b381d0a53f5558a6b889b09c67567ff | Size: 2357
+[2026-05-09 15:01:06.994] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_423380142.jpg | SHA256: 4cd2e2bdf890b14c0e74deab83c79103f6125e2029cba57b5a70af471380c5df | Size: 52263
+[2026-05-09 15:01:07.233] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_442237987.jpg | SHA256: 112df50febbf6618d779a4fd7b41a6bc8615d729c218f3e0e568dcc193f595b1 | Size: 320225
+[2026-05-09 15:01:07.407] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_455220869.jpg | SHA256: 03b255359fddd6e0e174acd299b36967842023375d4dd4b1dd2797cbc37319a9 | Size: 210149
+[2026-05-09 15:01:07.604] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_477598618.jpg | SHA256: 5177dfc87b7aebfe6ec74d010026802f6301a68be55df61554dc748abdb6da11 | Size: 38247
+[2026-05-09 15:01:07.691] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_484886426.jpg | SHA256: ac69b9996768ad9b11a205c712215c25e8d6a027d0415a913808f711efe0e0e8 | Size: 382317
+[2026-05-09 15:01:08.230] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_538224537.jpg | SHA256: f641e558d72c5dea7402f3e92de0bae55526d8db96a1c05bb15f08f757ee0a43 | Size: 163353
+[2026-05-09 15:01:08.318] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_547887782.jpg | SHA256: f9029b42135f8f10fc44f0669f37044d2a438dd12dc7093b0a15b1a2206be768 | Size: 1888
+[2026-05-09 15:01:08.416] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_558137758.jpg | SHA256: b1e1d6c4e2a6c320e9a691701f82578fc562ae4af7ede18b80062e55c0db2a64 | Size: 167511
+[2026-05-09 15:01:08.573] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_572371996.jpg | SHA256: bc12d6bffc8365320eca3a8424b3df6be964e10c7d1a11ee443044b86ccc754d | Size: 6624
+[2026-05-09 15:01:08.652] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_578906086.jpg | SHA256: 5f4d34e51603ae509c804f5974ac2868a183615843b68f55523793c323bca70b | Size: 43128
+[2026-05-09 15:01:08.817] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_596262479.jpg | SHA256: 277390ac9cfa573753c336043a48b86e7efef7395925ceab8ec9c7db12388034 | Size: 16671
+[2026-05-09 15:01:08.996] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_616588783.jpg | SHA256: 65cd18b3b1307f701577c898885bf2678996cea3d5009731bc4a60c343af56b0 | Size: 24005
+[2026-05-09 15:01:09.143] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_631173602.jpg | SHA256: 92c6753a72f04ca637e85328061dd8a897e3d36e2157361a426a930861dd61c1 | Size: 99841
+[2026-05-09 15:01:09.166] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_634240297.jpg | SHA256: 0bad6e8a6a90e461dccaf613ebbe8e9971f3c50bacdffee678ae3a89272bb2c8 | Size: 30163
+[2026-05-09 15:01:09.320] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_646877561.jpg | SHA256: c7e13726d176dac227ef8706bd317a0acb51a6e59e1bdd06b25c756cedfcd967 | Size: 80229
+[2026-05-09 15:01:09.338] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_650094617.jpg | SHA256: 2f36b6a4caeae4fe0b38e5b2c94b754e220028bbb2abfac60d8e5632344a6a15 | Size: 29489
+[2026-05-09 15:01:09.346] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_650840323.jpg | SHA256: cdf66b9f299912ca60de61ff55f107a29be71bf91635bd5ec025cb38ddd25f9a | Size: 121897
+[2026-05-09 15:01:09.348] [FORENSIC] [FORENSIC  ] [0x7f7c68008360] Carved: /home/draxxx/laptop/movies/recover/carved/carved_651123148.jpg | SHA256: 3debd0d473092c235317dfb1150c739461d594e8c29e68bc426e481a2a6da761 | Size: 32969

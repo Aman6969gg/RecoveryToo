@@ -1,0 +1,39 @@
+=== RecoveryToo Log Started: 2026-05-09_12-37-07 ===
+=== RecoveryToo Log Started: 2026-05-09_12-37-07 ===
+[2026-05-09 12:37:07.686] [INFO    ] [CORE      ] [0x55f66bdf0500] RecoveryToo v1.0.0 starting
+[2026-05-09 12:37:07.686] [INFO    ] [SYSTEM    ] [0x55f66bdf0500] Qt version: 6.8.2
+[2026-05-09 12:37:07.686] [INFO    ] [SYSTEM    ] [0x55f66bdf0500] CPU cores: 4
+[2026-05-09 12:37:07.783] [INFO    ] [ENUM      ] [0x55f66c84eca0] Found device: /dev/sda (SSD, 238 GB)
+[2026-05-09 12:37:08.307] [INFO    ] [CORE      ] [0x55f66bdf0500] MainWindow initialized
+[2026-05-09 12:37:08.685] [INFO    ] [CORE      ] [0x55f66bdf0500] Main window shown
+[2026-05-09 12:37:08.690] [INFO    ] [UI        ] [0x55f66bdf0500] Device list refreshed: 1 drives
+[2026-05-09 12:37:17.774] [INFO    ] [DISK      ] [0x55f66bdf0500] Opened /dev/sda1 — size=246610537472 bytes, sector=512 B, sectors=481661206
+[2026-05-09 12:37:17.775] [INFO    ] [UI        ] [0x55f66bdf0500] Device selected: /dev/sda1
+[2026-05-09 12:38:07.486] [INFO    ] [WORKER    ] [0x55f66c84eca0] Scan started on /dev/sda1
+[2026-05-09 12:38:07.487] [INFO    ] [WORKER    ] [0x55f66c84eca0] Starting EXT4 inode recovery
+[2026-05-09 12:38:07.491] [WARN    ] [EXT4      ] [0x55f66c84eca0] Invalid EXT4 magic: 0x0000
+[2026-05-09 12:38:07.492] [WARN    ] [EXT4      ] [0x55f66c84eca0] Primary superblock invalid, trying backup...
+[2026-05-09 12:38:07.492] [WARN    ] [EXT4      ] [0x55f66c84eca0] Invalid EXT4 magic: 0x0157
+[2026-05-09 12:38:07.493] [WARN    ] [EXT4      ] [0x55f66c84eca0] Invalid EXT4 magic: 0x0000
+[2026-05-09 12:38:07.493] [WARN    ] [EXT4      ] [0x55f66c84eca0] Invalid EXT4 magic: 0x0000
+[2026-05-09 12:38:07.494] [ERROR   ] [EXT4      ] [0x55f66c84eca0] No valid superblock found
+[2026-05-09 12:38:07.494] [WARN    ] [WORKER    ] [0x55f66c84eca0] EXT4 parser init failed
+[2026-05-09 12:38:07.494] [INFO    ] [WORKER    ] [0x55f66c84eca0] Starting deep carving
+[2026-05-09 12:38:07.495] [INFO    ] [CARVE     ] [0x55f66c84eca0] Starting carving: offset 0 → 246610537472 (235186 MB)
+[2026-05-09 12:38:07.884] [FORENSIC] [FORENSIC  ] [0x7f3478003f30] Carved: /root/RecoveredFiles/carved/carved_82203901807.jpg | SHA256: 82bf8faad7df0774f112da660c584676aeee7d55ede2d386bec58334f738eea6 | Size: 1150
+[2026-05-09 12:38:30.190] [FORENSIC] [FORENSIC  ] [0x7f3478003f30] Carved: /root/RecoveredFiles/carved/carved_82225997521.jpg | SHA256: 5e88111468d165a3cbe7a7276d80846ab6647fa8e26fc9feef5e23c9531a31e6 | Size: 86219
+[2026-05-09 12:38:41.841] [FORENSIC] [FORENSIC  ] [0x7f3478003f30] Carved: /root/RecoveredFiles/carved/carved_82236101391.jpg | SHA256: dec2daeb7646055392eeee03087030e22aa19fd8a83c586f3b2686b43a3271dc | Size: 104442
+[2026-05-09 12:38:42.970] [FORENSIC] [FORENSIC  ] [0x7f3478003f30] Carved: /root/RecoveredFiles/carved/carved_82237133063.jpg | SHA256: 9f02a63c53a8e32a243f37368252a72373dfce2f41ace4578dd43710b34440ea | Size: 16751
+[2026-05-09 12:38:56.354] [FORENSIC] [FORENSIC  ] [0x7f3478003f30] Carved: /root/RecoveredFiles/carved/carved_82249011275.jpg | SHA256: a2635170973cc0df6b5e66fd9453a2c607a190078add2e61d871399c4071d0d5 | Size: 120737
+[2026-05-09 12:39:05.224] [FORENSIC] [FORENSIC  ] [0x7f3478003f30] Carved: /root/RecoveredFiles/carved/carved_82256998489.jpg | SHA256: 6f9c3a43e09671fcf9f9355970dba1e012bae874d8963028a14e46975a2c266a | Size: 90945
+[2026-05-09 12:39:15.465] [FORENSIC] [FORENSIC  ] [0x7f3478003f30] Carved: /root/RecoveredFiles/carved/carved_82265772388.jpg | SHA256: d907c9914b442afa6bc9706bfe37c588e0bbec51fee3ed052e4b3d5a85657fa6 | Size: 7054
+[2026-05-09 12:39:16.423] [FORENSIC] [FORENSIC  ] [0x7f3478002160] Carved: /root/RecoveredFiles/carved/carved_66050900.jpg | SHA256: b8aa15cb850ccfebc8276df2f02f1e6a0191fed0d4b5bc9fd88f25d91986d88e | Size: 140881
+[2026-05-09 12:40:23.268] [FORENSIC] [FORENSIC  ] [0x55f66bdf0500] Exported: /root/RecoveredFiles/carved/carved_82203901807.jpg → /root/RecoveredFiles/carved/carved_82203901807_1.jpg
+[2026-05-09 12:40:23.309] [FORENSIC] [FORENSIC  ] [0x55f66bdf0500] Exported: /root/RecoveredFiles/carved/carved_82225997521.jpg → /root/RecoveredFiles/carved/carved_82225997521_1.jpg
+[2026-05-09 12:40:23.401] [FORENSIC] [FORENSIC  ] [0x55f66bdf0500] Exported: /root/RecoveredFiles/carved/carved_82236101391.jpg → /root/RecoveredFiles/carved/carved_82236101391_1.jpg
+[2026-05-09 12:40:23.420] [FORENSIC] [FORENSIC  ] [0x55f66bdf0500] Exported: /root/RecoveredFiles/carved/carved_82237133063.jpg → /root/RecoveredFiles/carved/carved_82237133063_1.jpg
+[2026-05-09 12:40:23.443] [FORENSIC] [FORENSIC  ] [0x55f66bdf0500] Exported: /root/RecoveredFiles/carved/carved_82249011275.jpg → /root/RecoveredFiles/carved/carved_82249011275_1.jpg
+[2026-05-09 12:40:23.463] [FORENSIC] [FORENSIC  ] [0x55f66bdf0500] Exported: /root/RecoveredFiles/carved/carved_82256998489.jpg → /root/RecoveredFiles/carved/carved_82256998489_1.jpg
+[2026-05-09 12:40:23.505] [FORENSIC] [FORENSIC  ] [0x55f66bdf0500] Exported: /root/RecoveredFiles/carved/carved_82265772388.jpg → /root/RecoveredFiles/carved/carved_82265772388_1.jpg
+[2026-05-09 12:40:23.534] [FORENSIC] [FORENSIC  ] [0x55f66bdf0500] Exported: /root/RecoveredFiles/carved/carved_66050900.jpg → /root/RecoveredFiles/carved/carved_66050900_1.jpg
+[2026-05-09 12:40:24.819] [INFO    ] [EXPLORER  ] [0x55f66bdf0500] Recovery export: 8 copied, 0 failed

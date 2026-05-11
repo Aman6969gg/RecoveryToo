@@ -1,0 +1,27 @@
+=== RecoveryToo Log Started: 2026-05-09_11-34-20 ===
+=== RecoveryToo Log Started: 2026-05-09_11-34-20 ===
+[2026-05-09 11:34:20.667] [INFO    ] [CORE      ] [0x556031327500] RecoveryToo v1.0.0 starting
+[2026-05-09 11:34:20.667] [INFO    ] [SYSTEM    ] [0x556031327500] Qt version: 6.8.2
+[2026-05-09 11:34:20.667] [INFO    ] [SYSTEM    ] [0x556031327500] CPU cores: 4
+[2026-05-09 11:34:20.771] [INFO    ] [ENUM      ] [0x5560316f5d80] Found device: /dev/sda (SSD, 238 GB)
+[2026-05-09 11:34:20.914] [INFO    ] [CORE      ] [0x556031327500] MainWindow initialized
+[2026-05-09 11:34:21.434] [INFO    ] [CORE      ] [0x556031327500] Main window shown
+[2026-05-09 11:34:21.437] [INFO    ] [UI        ] [0x556031327500] Device list refreshed: 1 drives
+[2026-05-09 11:35:00.012] [INFO    ] [DISK      ] [0x556031327500] Opened /dev/sda1 — size=246610537472 bytes, sector=512 B, sectors=481661206
+[2026-05-09 11:35:00.012] [INFO    ] [UI        ] [0x556031327500] Device selected: /dev/sda1
+[2026-05-09 11:35:13.923] [INFO    ] [DISK      ] [0x556031327500] Closed /dev/sda1
+[2026-05-09 11:35:13.923] [INFO    ] [DISK      ] [0x556031327500] Opened /dev/sda1 — size=246610537472 bytes, sector=512 B, sectors=481661206
+[2026-05-09 11:35:13.924] [INFO    ] [UI        ] [0x556031327500] Device selected: /dev/sda1
+[2026-05-09 11:35:21.936] [INFO    ] [DISK      ] [0x556031327500] Closed /dev/sda1
+[2026-05-09 11:35:21.937] [INFO    ] [DISK      ] [0x556031327500] Opened /dev/sda1 — size=246610537472 bytes, sector=512 B, sectors=481661206
+[2026-05-09 11:35:21.939] [INFO    ] [UI        ] [0x556031327500] Device selected: /dev/sda1
+[2026-05-09 11:35:27.320] [INFO    ] [DISK      ] [0x556031327500] Closed /dev/sda1
+[2026-05-09 11:35:27.323] [INFO    ] [DISK      ] [0x556031327500] Opened /dev/sda2 — size=9448928256 bytes, sector=512 B, sectors=18454938
+[2026-05-09 11:35:27.323] [INFO    ] [UI        ] [0x556031327500] Device selected: /dev/sda2
+[2026-05-09 11:35:31.546] [INFO    ] [DISK      ] [0x556031327500] Closed /dev/sda2
+[2026-05-09 11:35:31.546] [INFO    ] [DISK      ] [0x556031327500] Opened /dev/sda2 — size=9448928256 bytes, sector=512 B, sectors=18454938
+[2026-05-09 11:35:31.546] [INFO    ] [UI        ] [0x556031327500] Device selected: /dev/sda2
+[2026-05-09 11:35:39.043] [INFO    ] [DISK      ] [0x556031327500] Closed /dev/sda2
+[2026-05-09 11:35:39.043] [INFO    ] [DISK      ] [0x556031327500] Opened /dev/sda1 — size=246610537472 bytes, sector=512 B, sectors=481661206
+[2026-05-09 11:35:39.044] [INFO    ] [UI        ] [0x556031327500] Device selected: /dev/sda1
+[2026-05-09 11:46:30.788] [INFO    ] [DISK      ] [0x556031327500] Closed /dev/sda1

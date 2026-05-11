@@ -1,0 +1,49 @@
+=== RecoveryToo Log Started: 2026-05-09_12-02-37 ===
+=== RecoveryToo Log Started: 2026-05-09_12-02-37 ===
+[2026-05-09 12:02:37.426] [INFO    ] [CORE      ] [0x55fc6c5ba500] RecoveryToo v1.0.0 starting
+[2026-05-09 12:02:37.426] [INFO    ] [SYSTEM    ] [0x55fc6c5ba500] Qt version: 6.8.2
+[2026-05-09 12:02:37.426] [INFO    ] [SYSTEM    ] [0x55fc6c5ba500] CPU cores: 4
+[2026-05-09 12:02:37.523] [INFO    ] [ENUM      ] [0x55fc6d01a420] Found device: /dev/sda (SSD, 238 GB)
+[2026-05-09 12:02:37.648] [INFO    ] [CORE      ] [0x55fc6c5ba500] MainWindow initialized
+[2026-05-09 12:02:38.212] [INFO    ] [CORE      ] [0x55fc6c5ba500] Main window shown
+[2026-05-09 12:02:38.216] [INFO    ] [UI        ] [0x55fc6c5ba500] Device list refreshed: 1 drives
+[2026-05-09 12:04:47.539] [INFO    ] [DISK      ] [0x55fc6c5ba500] Opened /dev/sda1 — size=246610537472 bytes, sector=512 B, sectors=481661206
+[2026-05-09 12:04:47.540] [INFO    ] [UI        ] [0x55fc6c5ba500] Device selected: /dev/sda1
+[2026-05-09 12:04:50.819] [INFO    ] [DISK      ] [0x55fc6c5ba500] Closed /dev/sda1
+[2026-05-09 12:04:50.819] [INFO    ] [DISK      ] [0x55fc6c5ba500] Opened /dev/sda1 — size=246610537472 bytes, sector=512 B, sectors=481661206
+[2026-05-09 12:04:50.819] [INFO    ] [UI        ] [0x55fc6c5ba500] Device selected: /dev/sda1
+[2026-05-09 12:05:03.252] [INFO    ] [WORKER    ] [0x55fc6d01a420] Scan started on /dev/sda1
+[2026-05-09 12:05:03.253] [INFO    ] [WORKER    ] [0x55fc6d01a420] Starting EXT4 inode recovery
+[2026-05-09 12:05:03.257] [WARN    ] [EXT4      ] [0x55fc6d01a420] Invalid EXT4 magic: 0x0000
+[2026-05-09 12:05:03.257] [WARN    ] [EXT4      ] [0x55fc6d01a420] Primary superblock invalid, trying backup...
+[2026-05-09 12:05:03.258] [WARN    ] [EXT4      ] [0x55fc6d01a420] Invalid EXT4 magic: 0x0157
+[2026-05-09 12:05:03.259] [WARN    ] [EXT4      ] [0x55fc6d01a420] Invalid EXT4 magic: 0x0000
+[2026-05-09 12:05:03.259] [WARN    ] [EXT4      ] [0x55fc6d01a420] Invalid EXT4 magic: 0x0000
+[2026-05-09 12:05:03.260] [ERROR   ] [EXT4      ] [0x55fc6d01a420] No valid superblock found
+[2026-05-09 12:05:03.260] [WARN    ] [WORKER    ] [0x55fc6d01a420] EXT4 parser init failed
+[2026-05-09 12:05:03.260] [INFO    ] [WORKER    ] [0x55fc6d01a420] Starting deep carving
+[2026-05-09 12:05:03.260] [INFO    ] [CARVE     ] [0x55fc6d01a420] Starting carving: offset 0 → 246610537472 (235186 MB)
+[2026-05-09 12:05:03.622] [FORENSIC] [FORENSIC  ] [0x7f71d0003730] Carved: /root/RecoveredFiles/carved/carved_82203901807.jpg | SHA256: 82bf8faad7df0774f112da660c584676aeee7d55ede2d386bec58334f738eea6 | Size: 1150
+[2026-05-09 12:05:08.301] [FORENSIC] [FORENSIC  ] [0x7f71d0003730] Carved: /root/RecoveredFiles/carved/carved_82207967731.mp3 | SHA256: b58b5ab88badb470b96833e19049fe9f46cbb1ae72ad524243a41223741f4a13 | Size: 52428800
+[2026-05-09 12:05:12.565] [FORENSIC] [FORENSIC  ] [0x7f71d0003730] Carved: /root/RecoveredFiles/carved/carved_82211218612.mp3 | SHA256: 7b2f867a75830dc97f171f04298cef18da8d2e4f67966d06910e73261af5d5da | Size: 52428800
+[2026-05-09 12:05:16.432] [FORENSIC] [FORENSIC  ] [0x7f71d0003730] Carved: /root/RecoveredFiles/carved/carved_82214070327.mp3 | SHA256: 7fc95d84f6ec3a17f17e351f7ac5089a91ec564fce22e7bc19f1c983e9344284 | Size: 52428800
+[2026-05-09 12:05:18.317] [FORENSIC] [FORENSIC  ] [0x7f71d0003730] Carved: /root/RecoveredFiles/carved/carved_82215253909.mp3 | SHA256: c09435dc229ef18351a8c2189170145b0ca7bdb2b8d1c3a80138df5800ca377c | Size: 52428800
+[2026-05-09 12:05:21.606] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13635574.elf | SHA256: f7cbd552265f5922e00d595a1c5672cb6debfcd1293c5e7f17ae8ac16a9d7873 | Size: 209715200
+[2026-05-09 12:05:23.865] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13648306.elf | SHA256: fa92f9943a383e3b8ee11368b33944fc2aa299240bfc7a9e0e48dee6b2533c07 | Size: 209715200
+[2026-05-09 12:05:26.852] [FORENSIC] [FORENSIC  ] [0x7f71d0003730] Carved: /root/RecoveredFiles/carved/carved_82223524421.mp3 | SHA256: a73315ef38d899258c3c1597cc78fb0b9d06358493ab14d8c8973c3ee4243b94 | Size: 52428800
+[2026-05-09 12:05:27.359] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13651030.elf | SHA256: 9414df5460477fb4be072e5f286b874ba508d453e830aceb4544e0067e053dab | Size: 209715200
+[2026-05-09 12:05:28.855] [FORENSIC] [FORENSIC  ] [0x7f71d0003730] Carved: /root/RecoveredFiles/carved/carved_82225997521.jpg | SHA256: 5e88111468d165a3cbe7a7276d80846ab6647fa8e26fc9feef5e23c9531a31e6 | Size: 86219
+[2026-05-09 12:05:30.693] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13654970.elf | SHA256: 7c0989872b8d702551c3958b5b02f655c5b5f123455688b07a5f43c5b5dab9fc | Size: 209715200
+[2026-05-09 12:05:34.321] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13656454.elf | SHA256: 1f01d959a7851f875b10679f2f36f0c774a260045a599e8527548590846bb64c | Size: 209715200
+[2026-05-09 12:05:36.901] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13659618.elf | SHA256: a78c100dbb63609bdd003301ea470f7d43e2ff8e4d0338e68d51afd2a39eadb9 | Size: 209715200
+[2026-05-09 12:05:39.486] [FORENSIC] [FORENSIC  ] [0x7f71d0003730] Carved: /root/RecoveredFiles/carved/carved_82236101391.jpg | SHA256: dec2daeb7646055392eeee03087030e22aa19fd8a83c586f3b2686b43a3271dc | Size: 104442
+[2026-05-09 12:05:39.608] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13660286.elf | SHA256: 8c7e9e9d13b1860e992df095c0c55dbbee598534783908f062bd8ffec261088a | Size: 209715200
+[2026-05-09 12:05:40.355] [FORENSIC] [FORENSIC  ] [0x7f71d0003730] Carved: /root/RecoveredFiles/carved/carved_82237133063.jpg | SHA256: 9f02a63c53a8e32a243f37368252a72373dfce2f41ace4578dd43710b34440ea | Size: 16751
+[2026-05-09 12:05:42.177] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13661794.elf | SHA256: e607605d311182f3f618bfe49be93428579153fb0e77a7de2febf35927168753 | Size: 209715200
+[2026-05-09 12:05:45.097] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13663734.elf | SHA256: 18c70d0d38b4d171aa6a8815a96c1b907c0ba1039c5b0b4b0d6aefe2c9d4e85d | Size: 209715200
+[2026-05-09 12:05:48.995] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13666378.elf | SHA256: ebc7919212960f22e2a811bb42add36caa3299ee3741c7e574643ff60f6ee74a | Size: 209715200
+[2026-05-09 12:05:51.469] [FORENSIC] [FORENSIC  ] [0x7f71d0003730] Carved: /root/RecoveredFiles/carved/carved_82249011275.jpg | SHA256: a2635170973cc0df6b5e66fd9453a2c607a190078add2e61d871399c4071d0d5 | Size: 120737
+[2026-05-09 12:05:52.971] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13667590.elf | SHA256: 118889ce174caf0ce70b38d8c279d7ecd4cac6c9ce7cf7ce0168f288dbbd2d4a | Size: 209715200
+[2026-05-09 12:05:56.053] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13668882.elf | SHA256: fc719fd0d3a50b913093f0e33936889e9277bb7819cc85a04576ed0f94b16d9b | Size: 209715200
+[2026-05-09 12:05:56.490] [FORENSIC] [FORENSIC  ] [0x7f71d0003730] Carved: /root/RecoveredFiles/carved/carved_82252783489.mp3 | SHA256: 3fd8c5b853a6713ed6bef9a874aaecd732e78fcf5f20b1b33ed1a2fb3c2556b8 | Size: 52428800
+[2026-05-09 12:05:59.366] [FORENSIC] [FORENSIC  ] [0x7f71d0002160] Carved: /root/RecoveredFiles/carved/carved_13670414.elf | SHA256: 73806d82987e41e00652d4fec86a4f1e3972ab013260a8d30dd9c52327131cef | Size: 209715200
